@@ -1,34 +1,72 @@
+# Raylla Silva
 
-<h1 align="center">Olá 👋, me chamo Raylla Silva</h1>
-<h3 align="center">Desenvolvedora e apaixonada por tecnologia</h3>
+<p align="center">
+  <strong>DevOps & Cloud Engineer | Em evolução para Platform Engineering</strong>
+</p>
 
-- 🌱 Atualmente estou aprendendendo ![PHP](https://img.shields.io/badge/PHP-363B96?style=for-the-badge&logo=php&logoColor=white)
- ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
- ![JAVA](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
- ![AWS](https://img.shields.io/badge/Amazon_AWS-232F3E?style=for-the-badge&logo=amazon-aws&logoColor=white)
+<p align="center">
+  Construindo, automatizando e implantando soluções em nuvem.
+</p>
 
-- 👨‍💻 Alguns dos meus projetos se encontram em [![GitHub](https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Raylla-Silva12)
+<p align="center">
+  <a href="https://www.linkedin.com/in/raylla-lopes-silva-50554220b/">
+    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat&logo=linkedin&logoColor=white" alt="LinkedIn">
+  </a>
+  <a href="mailto:raylla.l.silva@gmail.com">
+    <img src="https://img.shields.io/badge/E--mail-EA4335?style=flat&logo=gmail&logoColor=white" alt="E-mail">
+  </a>
+  <a href="https://github.com/Raylla-Silva12">
+    <img src="https://img.shields.io/badge/GitHub-181717?style=flat&logo=github&logoColor=white" alt="GitHub">
+  </a>
+</p>
 
-- 📫 Para entrar em contato [![Email](https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white)](raylla.l.silva@gmail.com)
+---
 
-<h3>Linguagens e ferramentas que estudo e utilizo</h3>
+Tenho interesse em construir e operar soluções confiáveis, automatizadas e escaláveis. Meu foco está em **Cloud, containers, CI/CD, infraestrutura e automação**, aproximando desenvolvimento e operações.
 
-![MySQL](https://img.shields.io/badge/MySQL-005C84?style=for-the-badge&logo=mysql&logoColor=white)
-![HTML](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
-![CSS](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-323330?style=for-the-badge&logo=javascript&logoColor=F7DF1E)
-![Saas](https://img.shields.io/badge/Sass-CC6699?style=for-the-badge&logo=sass&logoColor=white)
-![PHP](https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![JAVA](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
-![AWS](https://img.shields.io/badge/Amazon_AWS-232F3E?style=for-the-badge&logo=amazon-aws&logoColor=white)
-![Jquery](https://img.shields.io/badge/jQuery-0769AD?style=for-the-badge&logo=jquery&logoColor=white)
-![Bootstrap](https://img.shields.io/badge/Bootstrap-563D7C?style=for-the-badge&logo=bootstrap&logoColor=white)
-![Photoshop](https://img.shields.io/badge/Adobe%20Photoshop-31A8FF?style=for-the-badge&logo=Adobe%20Photoshop&logoColor=black)
-![VSCode](https://img.shields.io/badge/Visual_Studio_Code-0078D4?style=for-the-badge&logo=visual%20studio%20code&logoColor=white)
-![VisualStudio](https://img.shields.io/badge/Visual_Studio-5C2D91?style=for-the-badge&logo=visual%20studio&logoColor=white)
-![Git](https://img.shields.io/badge/GIT-E44C30?style=for-the-badge&logo=git&logoColor=white)
+Atualmente, direciono meus estudos e projetos para aprofundar conhecimentos em engenharia de plataformas, boas práticas de entrega contínua e operação de aplicações em nuvem.
 
-##
+## Stack técnica
 
-![Raylla-Silva12](https://github-readme-stats.vercel.app/api/top-langs?username=raylla-silva12&theme=blue-green)
+**Tecnologias e ferramentas que utilizo**
+
+<p>
+  <img src="https://skillicons.dev/icons?i=python,go,docker,gcp,git,gitlab,postgres,mysql" alt="Python, Go, Docker, Google Cloud, Git, GitLab, PostgreSQL e MySQL">
+</p>
+
+**Em estudo e aprofundamento**
+
+<p>
+  <img src="https://skillicons.dev/icons?i=azure,aws,kubernetes,terraform" alt="Azure, AWS, Kubernetes e Terraform">
+</p>
+
+Também venho estudando práticas de observabilidade, arquitetura de aplicações, infraestrutura como código e Platform Engineering.
+
+## Projetos em destaque
+
+### Gatos e Cães — Ubatuba
+
+Aplicação web voltada à divulgação de animais disponíveis para adoção, conectando a iniciativa a ONGs e protetores.
+
+**Tecnologias e práticas aplicadas:**
+- Python no desenvolvimento do backend
+- PostgreSQL para persistência de dados
+- Docker para containerização
+- Google Cloud Run para execução da aplicação
+- GitLab para versionamento e pipeline de deploy
+- IAM para gerenciamento de permissões
+
+O projeto permite praticar o ciclo de entrega de uma aplicação: desenvolvimento, empacotamento, configuração de serviços em nuvem e implantação.
+
+## Atualmente desenvolvendo
+
+- Projetos práticos de automação e infraestrutura como código.
+- Pipelines CI/CD mais consistentes e reutilizáveis.
+- Aplicações containerizadas e implantação em cloud.
+- Conhecimentos de observabilidade, confiabilidade e engenharia de plataformas.
+
+---
+
+<p align="center">
+  <sub>Aberta a aprender, construir e compartilhar soluções.</sub>
+</p>
