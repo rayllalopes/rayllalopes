@@ -1,11 +1,11 @@
-# Raylla Silva
+# Raylla Lopes
 
 <p align="center">
-  <strong>DevOps & Cloud Engineer | Em evolução para Platform Engineering</strong>
+  <strong>DevOps & Cloud | Em desenvolvimento para Platform Engineering</strong>
 </p>
 
 <p align="center">
-  Construindo, automatizando e implantando soluções em nuvem.
+  Construindo, automatizando e operando soluções em nuvem.
 </p>
 
 <p align="center">
@@ -15,7 +15,7 @@
   <a href="mailto:raylla.l.silva@gmail.com">
     <img src="https://img.shields.io/badge/E--mail-EA4335?style=flat&logo=gmail&logoColor=white" alt="E-mail">
   </a>
-  <a href="https://github.com/Raylla-Silva12">
+  <a href="https://github.com/rayllalopes">
     <img src="https://img.shields.io/badge/GitHub-181717?style=flat&logo=github&logoColor=white" alt="GitHub">
   </a>
 </p>
@@ -44,7 +44,7 @@ Também venho estudando práticas de observabilidade, arquitetura de aplicaçõe
 
 ## Projetos em destaque
 
-- [Gatos e Cães — Ubatuba](https://github.com/Raylla-Silva12/Adocao)
+- [Gatos e Cães — Ubatuba](https://github.com/rayllalopes/Adocao)
 
 ## Atualmente desenvolvendo
 
@@ -56,5 +56,5 @@ Também venho estudando práticas de observabilidade, arquitetura de aplicaçõe
 ---
 
 <p align="center">
-  <sub>Aberta a aprender, construir e compartilhar soluções.</sub>
+  <sub>Aprendendo continuamente e construindo soluções na prática.</sub>
 </p>
