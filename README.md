@@ -1,7 +1,7 @@
 # Raylla Lopes S.
 
 <p align="center">
-  <strong>DevOps & Cloud | Em desenvolvimento para Platform Engineering</strong>
+  <strong>DevOps & Cloud | Platform Engineering</strong>
 </p>
 
 <p align="center">
