@@ -44,19 +44,7 @@ Também venho estudando práticas de observabilidade, arquitetura de aplicaçõe
 
 ## Projetos em destaque
 
-### Gatos e Cães — Ubatuba
-
-Aplicação web voltada à divulgação de animais disponíveis para adoção, conectando a iniciativa a ONGs e protetores.
-
-**Tecnologias e práticas aplicadas:**
-- Python no desenvolvimento do backend
-- PostgreSQL para persistência de dados
-- Docker para containerização
-- Google Cloud Run para execução da aplicação
-- GitLab para versionamento e pipeline de deploy
-- IAM para gerenciamento de permissões
-
-O projeto permite praticar o ciclo de entrega de uma aplicação: desenvolvimento, empacotamento, configuração de serviços em nuvem e implantação.
+- [Gatos e Cães — Ubatuba](https://github.com/Raylla-Silva12/Adocao)
 
 ## Atualmente desenvolvendo
 
